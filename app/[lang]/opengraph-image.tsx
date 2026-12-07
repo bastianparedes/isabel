@@ -27,6 +27,18 @@ const imageCopy = {
     format: "Online · Presencial",
     role: "Psicóloga",
   },
+  fr: {
+    title: "Accompagnement psychologique",
+    detail: "en allemand et en anglais",
+    format: "En ligne · En personne",
+    role: "Psychologue",
+  },
+  ru: {
+    title: "Психологическая поддержка",
+    detail: "на немецком и английском",
+    format: "Онлайн · Очно",
+    role: "Психолог",
+  },
 } as const;
 
 export default async function OpenGraphImage({

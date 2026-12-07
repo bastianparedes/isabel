@@ -33,6 +33,8 @@ export async function generateMetadata({
     de: "Isabel - psychologische Begleitung auf Deutsch und Englisch",
     en: "Isabel - psychological support in German and English",
     es: "Isabel - acompañamiento psicológico en alemán e inglés",
+    fr: "Isabel - accompagnement psychologique en allemand et en anglais",
+    ru: "Isabel - психологическая поддержка на немецком и английском языках",
   }[lang];
 
   return {

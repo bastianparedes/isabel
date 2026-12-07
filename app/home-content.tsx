@@ -8,7 +8,7 @@ import {
   Mail,
   Phone,
 } from "lucide-react";
-import { LANGUAGE_COOKIE } from "./site-metadata";
+import { isSiteLanguage, LANGUAGE_COOKIE } from "./site-metadata";
 
 const contactDetails = {
   email: "b.paredes.dev@gmail.com",
@@ -281,6 +281,181 @@ const content = {
     contactLead: "Agenda tu cita online o escríbeme directamente.",
     languageSelector: "Seleccionar idioma",
   },
+  fr: {
+    brand: "Isabel · Psychologue",
+    navigationLabel: "Navigation principale",
+    aboutNav: "À propos",
+    servicesNav: "Services",
+    processNav: "Déroulement",
+    book: "Contact",
+    eyebrow: "Accompagnement psychologique · En ligne et en personne",
+    headline: "Un espace sûr pour comprendre ce que vous ressentez",
+    lead: "Accompagnement psychologique en allemand et en anglais : thérapie par la parole, soutien psychologique clinique et exercices de réalité virtuelle. En ligne et en personne.",
+    firstConversation: "Organiser un premier échange",
+    viewServices: "Découvrir les services",
+    qualification:
+      "Psychologue · Master en Clinical Psychology and Psychotherapy (en cours)",
+    aboutEyebrow: "À propos",
+    aboutTitle: "Bonjour, je suis Isabel",
+    aboutParagraphs: [
+      "Je suis psychologue et je prépare actuellement un master en Clinical Psychology and Psychotherapy. Je crois que parler de ce qui nous préoccupe avec une personne qui sait vraiment écouter peut être le début d'un changement.",
+      "L'allemand est ma langue maternelle et je parle couramment anglais. Vous pouvez donc vous exprimer dans la langue où vous vous sentez le plus à l'aise. Chaque personne est différente : j'adapte l'accompagnement à vos besoins, et non l'inverse.",
+    ],
+    servicesEyebrow: "Services",
+    servicesTitle: "Un accompagnement psychologique adapté à vos besoins",
+    services: [
+      {
+        title: "Exercices de réalité virtuelle",
+        image: "/services/virtual-reality.webp",
+        imageAlt: "Personne portant un casque de réalité virtuelle lors d'un exercice thérapeutique",
+        description:
+          "Dans un environnement virtuel sécurisant, vous pouvez vous préparer à des situations difficiles et les pratiquer à votre rythme.",
+      },
+      {
+        title: "Thérapie par la parole",
+        image: "/services/talk-therapy.webp",
+        imageAlt: "Séance de thérapie psychologique dans un cabinet",
+        description:
+          "Des échanges réguliers offrent un espace pour explorer vos pensées et vos émotions, parler de ce qui est difficile et réfléchir ensemble aux prochaines étapes.",
+      },
+      {
+        title: "Accompagnement psychologique clinique",
+        image: "/services/clinical-support.webp",
+        imageAlt: "Femme participant à une séance psychologique en visioconférence depuis son domicile",
+        description:
+          "Un accompagnement individuel face aux difficultés émotionnelles, axé sur la régulation des émotions et des stratégies concrètes pour le quotidien.",
+      },
+    ],
+    modalities: "Séances : ",
+    online: "en ligne",
+    videoCall: " (en visioconférence) et ",
+    inPerson: "en personne",
+    languages: ". Langues : ",
+    german: "allemand",
+    and: " et ",
+    english: "anglais",
+    processEyebrow: "Déroulement",
+    processTitle: "Un parcours clair, sans engagement",
+    process: [
+      {
+        title: "Premier contact",
+        description:
+          "Écrivez-moi et nous échangerons brièvement pour voir si je peux vous accompagner.",
+      },
+      {
+        title: "Premier échange",
+        description:
+          "Nous ferons connaissance, vous me parlerez de votre situation et nous définirons vos objectifs ensemble.",
+      },
+      {
+        title: "Accompagnement",
+        description:
+          "Des échanges réguliers et un suivi de votre évolution, toujours à votre rythme.",
+      },
+    ],
+    commitmentEyebrow: "Mon engagement",
+    commitmentTitle: "Ce à quoi vous pouvez vous attendre",
+    commitments: [
+      "Confidentialité et respect",
+      "Une écoute attentive et sans jugement",
+      "Un accompagnement adapté à vos besoins",
+      "Une formation continue en psychologie clinique",
+      "Des échanges dans la langue où vous vous sentez le plus à l'aise",
+    ],
+    contactEyebrow: "Contact",
+    contactTitle: "Le premier pas est souvent le plus difficile",
+    bookAppointment: "Prendre rendez-vous",
+    contactLead:
+      "Prenez rendez-vous en ligne ou écrivez-moi directement.",
+    languageSelector: "Choisir la langue",
+  },
+  ru: {
+    brand: "Isabel · Психолог",
+    navigationLabel: "Основная навигация",
+    aboutNav: "Обо мне",
+    servicesNav: "Услуги",
+    processNav: "Как проходит работа",
+    book: "Связаться",
+    eyebrow: "Психологическая поддержка · Онлайн и очно",
+    headline: "Безопасное пространство, чтобы понять свои чувства",
+    lead: "Психологическая поддержка на немецком и английском языках: разговорная терапия, клиническая психологическая поддержка и упражнения в виртуальной реальности. Онлайн и очно.",
+    firstConversation: "Записаться на первую беседу",
+    viewServices: "Посмотреть услуги",
+    qualification:
+      "Психолог · Магистратура по клинической психологии и психотерапии (обучение продолжается)",
+    aboutEyebrow: "Обо мне",
+    aboutTitle: "Здравствуйте, я Isabel",
+    aboutParagraphs: [
+      "Я психолог и сейчас учусь в магистратуре по клинической психологии и психотерапии. Я верю, что разговор о том, что нас беспокоит, с человеком, который действительно умеет слушать, может стать началом перемен.",
+      "Мой родной язык — немецкий, и я свободно говорю по-английски. Вы можете говорить на том языке, на котором вам комфортнее. Все люди разные: я подстраиваю поддержку под ваши потребности, а не наоборот.",
+    ],
+    servicesEyebrow: "Услуги",
+    servicesTitle: "Психологическая поддержка с учетом ваших потребностей",
+    services: [
+      {
+        title: "Упражнения в виртуальной реальности",
+        image: "/services/virtual-reality.webp",
+        imageAlt: "Человек в VR-шлеме выполняет терапевтическое упражнение",
+        description:
+          "В безопасной виртуальной среде можно подготовиться к сложным ситуациям и отработать их в своем темпе.",
+      },
+      {
+        title: "Разговорная терапия",
+        image: "/services/talk-therapy.webp",
+        imageAlt: "Психологическая беседа в кабинете",
+        description:
+          "Регулярные беседы помогают разобраться в мыслях и чувствах, обсудить то, что вас тревожит, и вместе определить дальнейшие шаги.",
+      },
+      {
+        title: "Клиническая психологическая поддержка",
+        image: "/services/clinical-support.webp",
+        imageAlt: "Женщина участвует в психологической видеосессии из дома",
+        description:
+          "Индивидуальная поддержка при эмоциональных трудностях с акцентом на регуляцию эмоций и практические стратегии для повседневной жизни.",
+      },
+    ],
+    modalities: "Формат встреч: ",
+    online: "онлайн",
+    videoCall: " (видеосвязь) и ",
+    inPerson: "очно",
+    languages: ". Языки: ",
+    german: "немецкий",
+    and: " и ",
+    english: "английский",
+    processEyebrow: "Как проходит работа",
+    processTitle: "Понятный процесс без обязательств",
+    process: [
+      {
+        title: "Первый контакт",
+        description:
+          "Напишите мне, и мы коротко обсудим, смогу ли я вам помочь.",
+      },
+      {
+        title: "Первая беседа",
+        description:
+          "Мы познакомимся, вы расскажете о своей ситуации, и мы вместе определим ваши цели.",
+      },
+      {
+        title: "Поддержка",
+        description:
+          "Регулярные беседы и обсуждение вашего прогресса — всегда в комфортном для вас темпе.",
+      },
+    ],
+    commitmentEyebrow: "Мой подход",
+    commitmentTitle: "На что вы можете рассчитывать",
+    commitments: [
+      "Конфиденциальность и уважительное отношение",
+      "Внимательное слушание без осуждения",
+      "Поддержка с учетом ваших потребностей",
+      "Постоянное повышение квалификации в области клинической психологии",
+      "Беседы на языке, на котором вам комфортнее",
+    ],
+    contactEyebrow: "Контакты",
+    contactTitle: "Сделать первый шаг часто труднее всего",
+    bookAppointment: "Записаться на встречу",
+    contactLead: "Запишитесь онлайн или напишите мне напрямую.",
+    languageSelector: "Выбрать язык",
+  },
 } as const;
 
 export type Language = keyof typeof content;
@@ -294,11 +469,7 @@ export default function HomeContent({
   const text = content[language];
 
   function changeLanguage(nextLanguage: string) {
-    if (
-      nextLanguage !== "de" &&
-      nextLanguage !== "en" &&
-      nextLanguage !== "es"
-    ) {
+    if (!isSiteLanguage(nextLanguage)) {
       return;
     }
 
@@ -331,6 +502,8 @@ export default function HomeContent({
               <option value="de">Deutsch</option>
               <option value="en">English</option>
               <option value="es">Español</option>
+              <option value="fr">Français</option>
+              <option value="ru">Русский</option>
             </select>
           </nav>
         </div>
