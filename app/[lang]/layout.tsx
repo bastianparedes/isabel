@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import ForwardedForRequest from "../forwarded-for-request";
 import {
   isSiteLanguage,
   siteLanguages,
@@ -31,7 +32,10 @@ export default async function LanguageLayout({
 
   return (
     <html lang={lang}>
-      <body>{children}</body>
+      <body>
+        <ForwardedForRequest />
+        {children}
+      </body>
     </html>
   );
 }

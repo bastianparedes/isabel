@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ForwardedForRequest from "../forwarded-for-request";
 import { getLocalizedTitle, siteUrl } from "../site-metadata";
 import "../romantic.css";
 
@@ -14,7 +15,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="de">
-      <body>{children}</body>
+      <body>
+        <ForwardedForRequest />
+        {children}
+      </body>
     </html>
   );
 }
